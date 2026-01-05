@@ -3,7 +3,7 @@
 Applies machine learning to detect anomalies/fault conditions from industrial sensor signals.
 Designed to keep AI in your profile **without leaving automation**.
 
-## What recruiters see
+## 
 - Industry 4.0 thinking (monitoring → detection → action)
 - Practical ML (interpretable, deployable)
 - Clear evaluation + limitations
